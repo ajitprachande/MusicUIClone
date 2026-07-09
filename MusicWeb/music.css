@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+    --purple600: #1b0058;
+    --purple500: #281154;
+    --purple300: #270082;
+    --red600: #dc0000;
+    --body: #f9f6ff;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%
+}
+
+body {
+    font-family: "Roboto" sans-serif;
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin: 50px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    transition: 0.2s ease-in-out;
+
+}
+
+button:hover {
+    opacity: 0.8;
+    transition: 0.2s ease-in-out;
+}
+
+header {
+    height: 85px;
+    background-color: var(--purple300);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.9);
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 29px;
+
+}
+
+a {
+    color: white;
+    font-size: 17px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    line-height: 22px;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease-in;
+
+}
+
+a:hover {
+    border-bottom: 2px solid white;
+    transition: all 0.2s ease-in;
+    border-radius: 5px;
+}
+
+li {
+    text-decoration: none;
+}
+
+.logo {
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    color: var(--body);
+    font-size: 32px;
+    line-height: 45px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+}
+
+
+/* Main section startss */
+.hero-section {
+    background-image: url(../images/music_head.png);
+    background-size: cover;
+    height: 100vh;
+    color: var(--body);
+    display: grid;
+    place-items: center;
+    text-align: center;
+
+
+}
+
+.hero-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-section h1 {
+    font-size: 5.5rem;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    line-height: 134px;
+}
+
+.hero-section h3 {
+    font-size: 2rem;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    line-height: 45px;
+}
+
+.hero-section p {
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    line-height: 22px;
+}
+
+/* Music Section starts here */
+.music-section {
+    background-color: var(--purple500);
+    padding: 50px;
+    scroll-margin: 80px;
+}
+
+.music-section .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 35px;
+    color: #f9f6ff;
+}
+
+.music-section h4 {
+    line-height: 1.5;
+    font-weight: 550;
+}
+
+.ipad-icon-img {
+    position: relative;
+    top: 440px;
+    margin-top: -440px;
+}
+
+.primary-btn {
+    background-color: var(--red600);
+    color: var(--body);
+}
+
+.secondary-btn {
+    background-color: var(--purple300);
+    color: var(--body);
+}
+
+.about-music {
+    padding-top: 480px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-music .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 35px;
+
+}
+
+.video-section {
+    background-image: url("../images/musicvideo.png");
+    background-size: cover;
+    min-height: 850px;
+    color: var(--body);
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.video-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: -100px;
+}
+
+.video-section,
+h3 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 25px;
+
+}
+
+/* Gifts section starts here */
+.gift-section {
+    display: flex;
+    justify-content: center;
+    margin: 100px 0;
+    gap: 50px;
+    scroll-margin: 120px;
+}
+
+.gift-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* footer setion starts here */
+
+
+.footer-upper {
+    background-color: #1B0058;
+    padding: 25px;
+
+}
+
+.footer-upper>.container {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+
+}
+
+.footer-links ul {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    gap: 8px;
+}
+
+.footer-upper h4 {
+    color: var(--body);
+    padding-bottom: 10px;
+    border-bottom: 2px solid white;
+    margin-bottom: 10px;
+    font-weight: 900;
+    line-height: 15px;
+
+}
+
+.footer-lower {
+    padding: 25px 0;
+    background-color: #270082;
+}
+
+.footer-lower p {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--body);
+}
+
+/* for Drawer MenuBAr start*/
+/* .menuMobile{
+    background-color: var(--purple500);   
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translateX(100vw);
+    transition: 0.3s ease-in-out;
+}
+.menuMobile>ul{
+    display: flex;
+    flex-direction: column;
+}
+.menuMobile ul li{
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 0.2rem 0;
+    transition: 0.3s ease-in;
+}
+.menuMobile ul li:hover{
+    background-color: rgb(67, 62, 216);
+    color: var(--body);
+    transition: 0.3s ease-in-out;
+} 
+.Close_btn{
+    display: flex;
+    justify-content: end;
+    padding: 5px;
+    margin: 15px;
+}
+.show-menu{
+        transform: translateX(0);
+        transition: 0.3s ease-in-out;
+}  */
+
+/* for Drawer MenuBAr end*/
+
+/* Simple Drop Down menu start*/
+.menuMobile{
+    background-color: var(--purple500);    
+    display: none;
+
+}
+.menuMobile>ul{
+    display: flex;
+    flex-direction: column;
+}
+.menuMobile ul li{
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 0.2rem 0;
+    transition: 0.3s ease-in;
+}
+.menuMobile ul li:hover{
+    background-color: rgb(67, 62, 216);
+    color: var(--body);
+    transition: 0.3s ease-in-out;
+}
+.show-menu{
+    display: block;
+}    
+/* Simple Drop Down menu end*/
+
+
+/* Responsive web Code */
+@media (max-width:750px) {
+   
+
+    html {
+        font-size: 50%;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-bar {
+        display: block;
+    }
+
+    .menu-bar i {
+        cursor: pointer;
+        font-size: 25px;
+        color: var(--body);
+    }
+    .gift-section{
+        padding: 0 15px;
+        flex-direction: column;
+    }
+    .gift-section img{
+       
+        width:100%;
+    }
+    .footer-upper>.container {
+        flex-wrap: wrap;
+        gap: 20px;
+        color: white;
+    }
+
+    .footer-upper h4 {
+        text-align: center;
+    }
+
+    .footer-upper .footer-links {
+        width: 160px;
+    }
+}
+@media (min-width:750px) {
+    .menu-bar i {
+        display: none;
+    }
+    
+}
+/* music section image (ipad-icon-img) media query code(lapptop screen)*/
+@media (max-width:1024px) {
+    .ipad-icon-img{
+        margin-top: -300px;
+        top: 300px;
+    }
+    .ipad-icon-img img, .mac-img img{
+        max-width: 100%;
+    }
+    .about-music {
+        padding-top: 350px; 
+    }
+    .gift-section img{
+        width: 30rem;
+    }
+}
+
+
+@media (max-width:425px){
+     .ipad-icon-img{
+        margin-top: -100px;
+        top: 160px;
+    }
+    .about-music {
+        padding-top: 150px; 
+    }
+}
